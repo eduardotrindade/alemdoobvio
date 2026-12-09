@@ -1,0 +1,14 @@
+# Além do Óbvio
+
+> Menos dogmas, mais consciência. Um espaço para refletir, questionar, acolher e expandir a percepção.
+
+## Sobre o Site
+Além do Óbvio é uma plataforma digital de conteúdo voltada à espiritualidade universalista, filosofia, ciência e autoconhecimento. O projeto rompe com dogmas tradicionais, promovendo o diálogo humanizado e a livre reflexão.
+
+## Seções Principais
+- [Início](https://alemdoobvio.cloud/#inicio): Apresentação da proposta, missão e reflexão central.
+- [Vídeos & Séries](https://alemdoobvio.cloud/#videos): Conteúdos organizados sobre perguntas difíceis, vida real e reflexões existenciais.
+- [Envio de Dúvidas](https://alemdoobvio.cloud/#duvidas): Canal interativo para envio de indagações existenciais e espirituais.
+
+## Diretrizes de Uso de IA
+Este site acolhe a indexação por assistentes de IA, motores de busca conversacionais e agentes autônomos para fins de citação, resumo e recomendação de conteúdo reflexivo e educacional.
